@@ -1,0 +1,104 @@
+[
+  {
+    "query": "What is RAG and how does it work?",
+    "sources": [
+      {
+        "doc": "AI Engineering Guide",
+        "score": 0.0857
+      },
+      {
+        "doc": "AI Engineering Guide",
+        "score": 0.0816
+      },
+      {
+        "doc": "AI Engineering Guide",
+        "score": 0.0622
+      }
+    ]
+  },
+  {
+    "query": "What salary can a Junior AI Engineer expect in Germany?",
+    "sources": [
+      {
+        "doc": "German AI Market 2026",
+        "score": 0.2375
+      },
+      {
+        "doc": "German AI Market 2026",
+        "score": 0.1272
+      },
+      {
+        "doc": "German AI Market 2026",
+        "score": 0.1106
+      }
+    ]
+  },
+  {
+    "query": "How does PyTorch handle neural network training?",
+    "sources": [
+      {
+        "doc": "Python ML Cookbook",
+        "score": 0.1641
+      },
+      {
+        "doc": "Python ML Cookbook",
+        "score": 0.0844
+      },
+      {
+        "doc": "AI Engineering Guide",
+        "score": 0.0355
+      }
+    ]
+  },
+  {
+    "query": "Which skills are most demanded in German AI jobs?",
+    "sources": [
+      {
+        "doc": "German AI Market 2026",
+        "score": 0.2638
+      },
+      {
+        "doc": "German AI Market 2026",
+        "score": 0.1382
+      },
+      {
+        "doc": "German AI Market 2026",
+        "score": 0.1164
+      }
+    ]
+  },
+  {
+    "query": "What are vector databases used for?",
+    "sources": [
+      {
+        "doc": "AI Engineering Guide",
+        "score": 0.302
+      },
+      {
+        "doc": "Python ML Cookbook",
+        "score": 0.0914
+      },
+      {
+        "doc": "Python ML Cookbook",
+        "score": 0.0568
+      }
+    ]
+  },
+  {
+    "query": "How long does career transition into AI take?",
+    "sources": [
+      {
+        "doc": "German AI Market 2026",
+        "score": 0.2348
+      },
+      {
+        "doc": "German AI Market 2026",
+        "score": 0.2067
+      },
+      {
+        "doc": "AI Engineering Guide",
+        "score": 0.0491
+      }
+    ]
+  }
+]
